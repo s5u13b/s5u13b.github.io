@@ -28,8 +28,6 @@ bundle exec jekyll serve --force_polling --livereload
   <span><i class="fas fa-fw fa-map-marker-alt"></i> Hangzhou, China</span>
   <span><i class="fas fa-fw fa-envelope"></i> sunbiao0824@163.com</span>
   <!-- <span><i class="fas fa-fw fa-phone"></i> 18319714119</span> -->
-  <!-- <span><i class="fab fa-fw fa-weixin"></i> 18319714119 (ID: s5u13b)</span> -->
-  <span><i class="fab fa-fw fa-weixin"></i> s5u13b</span>
   <span><a href="https://scholar.google.com/citations?hl=zh-CN&user=k7BhaxQAAAAJ"><i class="fas fa-fw fa-graduation-cap"></i> Google Scholar</a></span>
   <span><a href="https://github.com/s5u13b"><i class="fab fa-fw fa-github"></i> GitHub</a></span>
   <span><a href="https://www.zhihu.com/people/xbnlzzl"><i class="fab fa-fw fa-zhihu"></i> 知乎</a></span>
